@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Портфолио — Александр Табиев</title>
+<meta name="claude:search" content="Студенческое портфолио будущего переводчика китайского языка Александра Табиева. Разделы: обо мне, ценности, два учебных кейса и кнопка на видеопрезентацию. Тёмно-синий и бордовый цвета, кнопки-вкладки.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4efe6;--card:#fffdf8;--ink:#14233f;--muted:#5b6578;--accent:#7a2336;--gold:#b88a4a;--line:#e3d9c6;--btn-text:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1829;--card:#18243b;--ink:#f1ece0;--muted:#a9b3c6;--accent:#d9738a;--gold:#d3a965;--line:#2a3a58}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans',system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 48px}
+h1,h2{font-family:'Playfair Display',Georgia,serif;margin:0}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.15}
+.sub{color:var(--muted);margin:10px 0 24px}
+.video{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;border-radius:14px;background:var(--accent);color:var(--btn-text);font-weight:600;font-size:17px;text-decoration:none;margin-bottom:22px}
+.video:hover{filter:brightness(1.1)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{flex:1 1 auto;padding:12px 16px;border-radius:12px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.tab:focus-visible,.video:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:14px;padding:22px}
+.panel[hidden]{display:none}
+h2{font-size:26px;margin-bottom:12px}
+.panel p{margin:0 0 12px}
+.val{display:grid;gap:12px;margin-top:16px}
+.val div{padding:14px;border:1px solid var(--line);border-radius:12px}
+.val b{display:block;color:var(--accent);margin-bottom:4px}
+.inner{display:flex;gap:8px;margin-bottom:16px}
+.inner .tab{padding:9px 12px;font-size:15px;border-color:var(--gold)}
+.inner .tab[aria-selected="true"]{background:var(--gold);color:#14233f}
+dl{margin:0}dt{font-weight:600;color:var(--accent);margin-top:12px}dd{margin:2px 0 0}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Портфолио: Табиев Александр</h1>
+<p class="sub">Студент 2 курса, переводческое дело, китайский язык. КазУМОиМЯ имени Абылай хана, 213 группа.</p>
+
+<a class="video" href="https://youtu.be/jWVNKPdYFzY?si=L_lPYIMl50sTHIzZ" target="_blank" rel="noopener">▶ Смотреть видеопрезентацию</a>
+
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" id="t-me" aria-selected="true" aria-controls="p-me">Кто я</button>
+<button class="tab" role="tab" id="t-cases" aria-selected="false" aria-controls="p-cases">Учебные кейсы</button>
+</div>
+
+<section class="panel" id="p-me" role="tabpanel" aria-labelledby="t-me">
+<h2>Кто я</h2>
+<p>Табиев Александр Антонович, студент 2 курса, будущий переводчик китайского языка. Китайский изучаю 1 год, уровень примерно HSK 3, родной язык русский. Моя цель: стать честным переводчиком китайского языка.</p>
+<div class="val">
+<div><b>Честность</b>«Адал азамат»: не списываю, работаю только по договору, без «блата».</div>
+<div><b>Ответственность</b>Сдаю работы в срок и отвечаю за точность каждого слова перевода.</div>
+</div>
+</section>
+
+<section class="panel" id="p-cases" role="tabpanel" aria-labelledby="t-cases" hidden>
+<h2>Учебные кейсы</h2>
+<div class="inner" role="tablist">
+<button class="tab" role="tab" id="c1" aria-selected="true" aria-controls="k1">Кейс 1</button>
+<button class="tab" role="tab" id="c2" aria-selected="false" aria-controls="k2">Кейс 2</button>
+</div>
+<div id="k1" role="tabpanel" aria-labelledby="c1">
+<p><b>Прагматическая адаптация текста на китайском языке для проекта по учебной дисциплине</b></p>
+<dl><dt>Задача</dt><dd>Адаптировать китайский текст для русскоязычного читателя.</dd>
+<dt>Действия</dt><dd>7 этапов прагматической адаптации, разбор реалий и подбор эквивалентов.</dd>
+<dt>Результат</dt><dd>Готовый адаптированный текст.</dd></dl>
+</div>
+<div id="k2" role="tabpanel" aria-labelledby="c2" hidden>
+<p><b>Межкультурная коммуникация и дебаты об этике ИИ в переводе</b></p>
+<dl><dt>Задача</dt><dd>Проанализировать правовые и этические риски внедрения искусственного интеллекта в профессиональный письменный перевод.</dd>
+<dt>Действия</dt><dd>В составе команды из 6 человек изучены кейсы нарушения авторских прав и утечки коммерческой тайны при использовании открытых нейросетей; разработана аргументационная база.</dd>
+<dt>Результат</dt><dd>Успешное выступление на университетских дебатах, сформулирован чек-лист безопасного использования ИИ для переводчиков.</dd></dl>
+</div>
+</section>
+</main>
+<script>
+function wire(btns){btns.forEach(function(b){b.addEventListener('click',function(){
+btns.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});});});}
+wire([document.getElementById('t-me'),document.getElementById('t-cases')]);
+wire([document.getElementById('c1'),document.getElementById('c2')]);
+</script>
+</body>
+</html>
